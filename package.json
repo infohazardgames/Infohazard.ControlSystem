@@ -1,0 +1,15 @@
+{
+  "name": "com.infohazard.controlsystem",
+  "displayName": "Infohazard.ControlSystem",
+  "version": "1.0.0",
+  "unity": "6000.7",
+  "description": "A system for defining controls for characters, and an implementation of character physics.",
+  "keywords": [],
+  "repository": {
+    "url": "https://github.com/infohazardgames/Infohazard.ControlSystem.git",
+    "type": "git"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "1.4.1"
+  }
+}
